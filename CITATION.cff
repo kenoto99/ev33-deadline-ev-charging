@@ -4,6 +4,7 @@ title: "Voltage and Thermal Limits on Deadline-Constrained Electric Vehicle Char
 version: 1.0.0
 date-released: 2026-12-05
 license: MIT
+doi: 10.5281/zenodo.24852065
 repository-code: "https://github.com/kenoto99/ev33-deadline-ev-charging"
 authors:
   - family-names: Ha-upala

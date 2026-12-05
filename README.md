@@ -1,5 +1,9 @@
 # EV33 reproducibility package
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24852065.svg)](https://doi.org/10.5281/zenodo.24852065)
+
+Archived release v1.0.0: doi:10.5281/zenodo.24852065
+
 Regenerates every result in "Voltage and Thermal Limits on Deadline-Constrained Electric Vehicle Charging: A Reproducible 33-Bus Study" (Experiments A to E, Tables II to VII, Figs. 2 to 5).
 
 ## Citation
