@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Voltage and Thermal Limits on Deadline-Constrained Electric Vehicle Charging: A Reproducible 33-Bus Study: code and data"
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+repository-code: "https://github.com/kenoto99/ev33-deadline-ev-charging"
+authors:
+  - family-names: Ha-upala
+    given-names: Nattapol
+    orcid: "https://orcid.org/0009-0002-8554-1430"
+    affiliation: "Rajamangala University of Technology Thanyaburi"
+  - family-names: Muankhaw
+    given-names: Theerapol
+    orcid: "https://orcid.org/0009-0002-3159-8271"
+    affiliation: "Rajamangala University of Technology Thanyaburi"
+  - family-names: Phanrattanachai
+    given-names: Kritphon
+    orcid: "https://orcid.org/0000-0002-7882-8006"
+    affiliation: "Phetchabun Rajabhat University"
+  - family-names: Sonasang
+    given-names: Somchat
+    orcid: "https://orcid.org/0000-0002-3261-4547"
+    affiliation: "Nakhon Phanom University"
+  - family-names: Angkawisittpan
+    given-names: Niwat
+    orcid: "https://orcid.org/0000-0001-5413-8417"
+    affiliation: "Mahasarakham University"
+  - family-names: Prabpal
+    given-names: Prakasit
+    orcid: "https://orcid.org/0000-0002-2252-744X"
+    affiliation: "Udon Thani Technical College"
+  - family-names: Boonraksa
+    given-names: Promphak
+    orcid: "https://orcid.org/0000-0002-6255-0521"
+    affiliation: "Rajamangala University of Technology Suvarnabhumi"
+keywords:
+  - distribution network
+  - electric vehicle charging
+  - least-laxity-first scheduling
+  - voltage regulation
+  - 33-bus feeder
+  - reproducibility
